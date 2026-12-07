@@ -1114,6 +1114,62 @@
     }
    },
    "source": "live"
+  },
+  {
+   "week_of": "2026-12-07",
+   "baked": "2026-12-07",
+   "pcs": {
+    "Maria Jimenez": {
+     "tracked": 12,
+     "active": 89,
+     "past5": 12,
+     "silent": 4,
+     "bal": 9431
+    },
+    "Queta Lopez": {
+     "tracked": 4,
+     "active": 71,
+     "past5": 4,
+     "silent": 0,
+     "bal": 0
+    },
+    "Vanessa Sanchez": {
+     "tracked": 32,
+     "active": 120,
+     "past5": 32,
+     "silent": 16,
+     "bal": 212046
+    },
+    "Marcella Sanchez": {
+     "tracked": 37,
+     "active": 108,
+     "past5": 36,
+     "silent": 14,
+     "bal": 14025
+    },
+    "Itzel Flores": {
+     "tracked": 18,
+     "active": 157,
+     "past5": 18,
+     "silent": 1,
+     "bal": 2098
+    },
+    "Bianca Padilla": {
+     "tracked": 4,
+     "active": 158,
+     "past5": 4,
+     "silent": 0,
+     "bal": 0
+    },
+    "Erika Gomez": {
+     "tracked": 2,
+     "active": 43,
+     "past5": 2,
+     "silent": 0,
+     "bal": 0
+    }
+   },
+   "source": "live"
   }
  ]
 }
