@@ -53,8 +53,8 @@ _Claude Tag: reply to the post with this block exactly as written._
 • Bianca Padilla (5) — 3 closed with $0 invoiced, 2 invoices past 45 days
 • Julian Hernandez (5) — 4 jobs waiting on an estimate, 1 estimate with no follow-up
 • Christian Nunez (4) — 2 over budget ceiling, 2 Work In Progress with no note
-• Erika Gomez (2) — 2 Work In Progress with no price
-• Dagoberto Marquez (2) — 2 over budget ceiling
+• @Erika Gomez (2) — 2 Work In Progress with no price
+• @Dagoberto Marquez (2) — 2 over budget ceiling
 ```
 
 ---

@@ -51,12 +51,12 @@ _Claude Tag: reply to the post with this block exactly as written._
 **Backlog** — still open from earlier days (ask here for anyone's list)
 • Vanessa Sanchez (31) — 15 invoices past 90 days, 9 invoices with no note, 7 Work In Progress with no price
 • Jaime Barraza (8) — 4 jobs waiting on an estimate, 4 estimates with no follow-up
-• Roger Conant (5) — 4 jobs waiting on an estimate, 1 estimate with no follow-up
-• Gary Miller (4) — 2 over budget ceiling, 1 job waiting on an estimate, 1 Work In Progress job with no note
+• @Roger Conant (5) — 4 jobs waiting on an estimate, 1 estimate with no follow-up
+• @Gary Miller (4) — 2 over budget ceiling, 1 job waiting on an estimate, 1 Work In Progress job with no note
 • Maria Jimenez (3) — 2 invoices with no note, 1 invoice past 90 days
-• Julio Salas (3) — 2 jobs waiting on an estimate, 1 estimate with no follow-up
+• @Julio Salas (3) — 2 jobs waiting on an estimate, 1 estimate with no follow-up
 • Brandi Borboa (2) — 2 jobs waiting on an estimate
-• Elvin Gomez (2) — 1 job waiting on an estimate, 1 estimate with no follow-up
+• @Elvin Gomez (2) — 1 job waiting on an estimate, 1 estimate with no follow-up
 ```
 
 ---

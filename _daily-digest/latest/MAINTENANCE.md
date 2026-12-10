@@ -47,7 +47,7 @@ _Claude Tag: reply to the post with this block exactly as written._
 • Itzel Flores (17) — 11 estimates with no follow-up, 2 closed with $0 invoiced, 2 over budget ceiling, 1 invoice past 90 days, 1 Pending Sales / Pre-Production showing work
 • Luis Arellano (12) — 12 estimates with no follow-up
 • Shane Tejeda (11) — 10 estimates with no follow-up, 1 job waiting on an estimate
-• Quintin Berrellez (4) — 3 estimates with no follow-up, 1 job waiting on an estimate
+• @Quintin Berrellez (4) — 3 estimates with no follow-up, 1 job waiting on an estimate
 ```
 
 ---

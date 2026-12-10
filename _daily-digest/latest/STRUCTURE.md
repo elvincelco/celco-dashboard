@@ -43,13 +43,13 @@ _Claude Tag: reply to the post with this block exactly as written._
 **Backlog** — still open from earlier days (ask here for anyone's list)
 • Roger Conant (20) — 18 estimates with no follow-up, 2 jobs waiting on an estimate
 • Jaime Barraza (10) — 9 estimates with no follow-up, 1 job waiting on an estimate
-• Queta Lopez (7) — 3 invoices past 90 days, 2 Work In Progress with no price, 1 estimate with no follow-up, 1 invoice with no note
+• @Queta Lopez (7) — 3 invoices past 90 days, 2 Work In Progress with no price, 1 estimate with no follow-up, 1 invoice with no note
 • Maria Jimenez (6) — 4 invoices with no note, 2 invoices past 90 days
 • Jesus Munoz (5) — 4 over budget ceiling, 1 job waiting on an estimate
-• Brandi Borboa (3) — 2 jobs waiting on an estimate, 1 estimate with no follow-up
-• Elvin Gomez (1) — 1 job waiting on an estimate
-• Julio Salas (1) — 1 estimate with no follow-up
-• Jose Tavarez (1) — 1 estimate with no follow-up
+• @Brandi Borboa (3) — 2 jobs waiting on an estimate, 1 estimate with no follow-up
+• @Elvin Gomez (1) — 1 job waiting on an estimate
+• @Julio Salas (1) — 1 estimate with no follow-up
+• @Jose Tavarez (1) — 1 estimate with no follow-up
 ```
 
 ---
